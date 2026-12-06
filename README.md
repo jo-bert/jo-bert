@@ -3,8 +3,7 @@
 I’m a full-stack engineer based in Kuala Lumpur with 7+ years in banking and e-commerce. I’ve led React
 and TypeScript frontend modernization and shipped Java and Spring Boot services in production.
 
-[Portfolio](https://albertjonathan.dev/) · [LinkedIn](https://linkedin.com/in/albertjonathan3) ·        
-[Email](mailto:albert.jonathan23@gmail.com)
+[Portfolio](https://albertjonathan.dev/) · [LinkedIn](https://linkedin.com/in/albertjonathan3) · [Email](mailto:albert.jonathan23@gmail.com)
 
 ## Selected work
 
